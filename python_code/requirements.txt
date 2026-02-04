@@ -1,0 +1,1 @@
+pip install numpy pillow ultralytics tensorflow ai-edge-litert

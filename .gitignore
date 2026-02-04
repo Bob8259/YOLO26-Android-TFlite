@@ -1,0 +1,42 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# IntelliJ/Android Studio files
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/copyright/
+!.idea/inspectionProfiles/
+!.idea/icon.png
+!.idea/vcs.xml
+
+# Android/NDK files
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Kotlin files
+.kotlin/
+kotlin-daemon-*.sys2.log
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+build_log.txt
